@@ -1,21 +1,153 @@
 #EXTM3U
+#EXTINF:-1 tvg-name="M. LALIGA 3" group-title="Canlı Maç",21:00 | England League Cup | Cadiz vs Sporting Gijon | M. LALIGA 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=469d921f4452a279b76dc4df1d3146dfba900a35
+#EXTINF:-1 tvg-name="MATCH!" group-title="Canlı Maç",21:00 | England League Cup | Cadiz vs Sporting Gijon | MATCH! [RU]
+http://127.0.0.1:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
 #EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",23:00 | England League Cup | Fleetwood Town vs Everton | SKY SPORTS MAIN EVENT 1 [GB]
 http://127.0.0.1:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
 #EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",23:00 | England League Cup | Fleetwood Town vs Everton | SKY SPORTS MAIN EVENT 2 [GB]
 http://127.0.0.1:6878/ace/getstream?id=78266c15035d0ad8cbc58f821733931e1de434ab
+#EXTINF:-1 tvg-name="BEIN SPORTS 2" group-title="Canlı Maç",23:00 | England League Cup | Fleetwood Town vs Everton | BEIN SPORTS 2 [FR]
+http://127.0.0.1:6878/ace/getstream?id=edb507e38394d614c9ff55805c9d354ae13210bc
+#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",23:00 | England League Cup | Fleetwood Town vs Everton | SETANTA 1 [UA]
+http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
+#EXTINF:-1 tvg-name="M. LALIGA 2" group-title="Canlı Maç",23:00 | England League Cup | Granada vs Athletic Club | M. LALIGA 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=b8eb9c9868d487402569bba2d97a8af113d033fe
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 2" group-title="Canlı Maç",23:00 | England League Cup | Granada vs Athletic Club | ELEVEN SPORTS 2 [PL]
+http://127.0.0.1:6878/ace/getstream?id=54a4a28882d3cae1ca19de5d4b022ebea40351f9
 #EXTINF:-1 tvg-name="PREMIER SPORT 1" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | PREMIER SPORT 1 [GB]
 http://127.0.0.1:6878/ace/getstream?id=75a56863b6fe0407ad4305b4d7ee5643c3923565
 #EXTINF:-1 tvg-name="PREMIER SPORT 1 (2)" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | PREMIER SPORT 1 (2) [GB]
 http://127.0.0.1:6878/ace/getstream?id=13ddaf59c0f2d760fd3775acc254e13825206eac
+#EXTINF:-1 tvg-name="MOVISTAR PLUS+ 1" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | MOVISTAR PLUS+ 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=e014ef98625b8ff64d8b9e1b6d306a36b9280627
+#EXTINF:-1 tvg-name="MOVISTAR PLUS+ 2" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | MOVISTAR PLUS+ 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=6dd276db7f56f52974f267d6c6843183bedc142f
+#EXTINF:-1 tvg-name="M. LALIGA 1" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | M. LALIGA 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=31c19ffb3472c289c5bbbbc174449c8ed0d19e38
+#EXTINF:-1 tvg-name="M. LALIGA 2" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | M. LALIGA 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=5e70d92b0bb5d520867937bd4fb5fb7a5248e938
+#EXTINF:-1 tvg-name="M. LALIGA 3" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | M. LALIGA 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=2fa11516a9bc385069a1ba4fe508ef5968ad4c0c
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 1" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | ELEVEN SPORTS 1 [PL]
+http://127.0.0.1:6878/ace/getstream?id=7ac2d74ef6df9d15012992d7e0e635a95f58c652
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 1 (2)" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | ELEVEN SPORTS 1 (2) [PL]
+http://127.0.0.1:6878/ace/getstream?id=14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 tvg-name="MATCH!" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | MATCH! [RU]
+http://127.0.0.1:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-name="MATCH! FOOTBALL 2" group-title="Canlı Maç",23:00 | England League Cup | Real Avila vs Real Madrid | MATCH! FOOTBALL 2 [RU]
+http://127.0.0.1:6878/ace/getstream?id=ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Ajax vs Getafe | ELEVEN DAZN 1 [PT]
+http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
 #EXTINF:-1 tvg-name="TNT SPORT 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Ajax vs Getafe | TNT SPORT 3 [GB]
 http://127.0.0.1:6878/ace/getstream?id=5f966c123759de46dff29c379266b7a403452033
 #EXTINF:-1 tvg-name="TNT SPORT 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Ajax vs Getafe | TNT SPORT 3 (2) [GB]
 http://127.0.0.1:6878/ace/getstream?id=d57ebd44296b0c92c0661cc964e737a54b852cec
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Ajax vs Getafe | M+ LIGA DE CAMPEONES [ES]
+http://127.0.0.1:6878/ace/getstream?id=bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Ajax vs Getafe | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Ajax vs Getafe | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="DAZN 1 BAR 1" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Ajax vs Getafe | DAZN 1 BAR 1 [DE]
+http://127.0.0.1:6878/ace/getstream?id=897e73c9d578848f596585314ecb9ae067c0e229
+#EXTINF:-1 tvg-name="DAZN 1 BAR 2" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Ajax vs Getafe | DAZN 1 BAR 2 [DE]
+http://127.0.0.1:6878/ace/getstream?id=d0a5eb107ed5d70f542e7483e2d0f9068b15f6c4
+#EXTINF:-1 tvg-name="ZIGGO SPORT 1" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Ajax vs Getafe | ZIGGO SPORT 1 [NL]
+http://127.0.0.1:6878/ace/getstream?id=fcd7621df513f600652b4813d5d8fd1daed60058
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Ajax vs Getafe | ZIGGO SPORT 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=8e475c8b9f12270c524f88f5659cc6811fc1399c
+#EXTINF:-1 tvg-name="ELEVEN DAZN 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Atalanta vs Mjallby | ELEVEN DAZN 3 [PT]
+http://127.0.0.1:6878/ace/getstream?id=dae7d1251f069516cc0a9c8f15f6639d2a17df1e
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Atalanta vs Mjallby | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Atalanta vs Mjallby | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="POLSAT SPORT PREMIUM 1" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Atalanta vs Mjallby | POLSAT SPORT PREMIUM 1 [PL]
+http://127.0.0.1:6878/ace/getstream?id=4ce55db7e578ff52a6e526cf610e477464b8a99f
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Borac Banja Luka vs Riga | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Borac Banja Luka vs Riga | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | CSKA Sofia vs Thun | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | CSKA Sofia vs Thun | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | CSU Craiova vs Kobenhavn | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | CSU Craiova vs Kobenhavn | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="ELEVEN DAZN 4" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Crvena Zvezda vs Trabzonspor | ELEVEN DAZN 4 [PT]
+http://127.0.0.1:6878/ace/getstream?id=0f32c0131a2d9444996410801f4e18b04384db98
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Crvena Zvezda vs Trabzonspor | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Crvena Zvezda vs Trabzonspor | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Gent vs Brann | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Gent vs Brann | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Inter Club dEscaldes vs AGF | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Inter Club dEscaldes vs AGF | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Jablonec vs Iberia 1999 | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Jablonec vs Iberia 1999 | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Kauno Zalgiris vs Freiburg | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Kauno Zalgiris vs Freiburg | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Lugano vs SintTruiden | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Lugano vs SintTruiden | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Midtjylland vs Hajduk Split | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Midtjylland vs Hajduk Split | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 5" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Monaco vs Lincoln Red Imps | M+ LIGA DE CAMPEONES 5 [ES]
+http://127.0.0.1:6878/ace/getstream?id=a9c74cf2e0c00730c693e9b528cda85b934cad8c
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Monaco vs Lincoln Red Imps | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Monaco vs Lincoln Red Imps | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Nordsjaelland vs KuPS | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Nordsjaelland vs KuPS | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="ELEVEN DAZN 2" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Panathinaikos vs Brighton & Hove Albion | ELEVEN DAZN 2 [PT]
+http://127.0.0.1:6878/ace/getstream?id=d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
 #EXTINF:-1 tvg-name="TNT SPORT 1" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Panathinaikos vs Brighton & Hove Albion | TNT SPORT 1 [GB]
 http://127.0.0.1:6878/ace/getstream?id=19c5c13a8e7273d78d53fdaea3deaf1b80e938fa
 #EXTINF:-1 tvg-name="TNT SPORT 1 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Panathinaikos vs Brighton & Hove Albion | TNT SPORT 1 (2) [GB]
 http://127.0.0.1:6878/ace/getstream?id=efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 2" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Panathinaikos vs Brighton & Hove Albion | M+ LIGA DE CAMPEONES 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=424065d6d1e52f7aa752d17d8edc3a445ce14923
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Panathinaikos vs Brighton & Hove Albion | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Panathinaikos vs Brighton & Hove Albion | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="POLSAT SPORT PREMIUM 2" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Panathinaikos vs Brighton & Hove Albion | POLSAT SPORT PREMIUM 2 [PL]
+http://127.0.0.1:6878/ace/getstream?id=3147c586346aee00c005d1caa55204d38678c95f
 #EXTINF:-1 tvg-name="TNT SPORT 2" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Paphos vs Hearts | TNT SPORT 2 [GB]
 http://127.0.0.1:6878/ace/getstream?id=01dcc1ea3387c2b73953efe3f52286a770737d7c
 #EXTINF:-1 tvg-name="TNT SPORT 2 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Paphos vs Hearts | TNT SPORT 2 (2) [GB]
 http://127.0.0.1:6878/ace/getstream?id=d63d8a57cf471394bfa9f619bbd68b01ae27a801
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Paphos vs Hearts | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Paphos vs Hearts | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Sporting Braga vs Egnatia Rrogozhine | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Sporting Braga vs Egnatia Rrogozhine | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Twente vs Kairat | M+ LIGA DE CAMPEONES 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=90f7941c6bf7ca4b18084a1dca7bc15b9b179373
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 3 (2)" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Twente vs Kairat | M+ LIGA DE CAMPEONES 3 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=67723a23285909ddac305872c43590ec208c2765
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",23:00 | Europe UEFA Conference League | Twente vs Kairat | ZIGGO SPORT 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=868a6187d6aeec65ded84bd777814c9f7b7a9027
+#EXTINF:-1 tvg-name="BEIN SPORTS XTRA N" group-title="Canlı Maç",23:45 | Portugal Taca de Portugal | Benfica vs Tondela | BEIN SPORTS XTRA N [ES]
+http://127.0.0.1:6878/ace/getstream?id=e8e459656f964f601ad4bcda8b81a43ba41c68f9
