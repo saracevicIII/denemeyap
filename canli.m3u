@@ -1,87 +1,293 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="BEIN SPORTS 2" group-title="Canlı Maç",20:00 | Germany Bundesliga | Nice vs Toulouse | BEIN SPORTS 2 [FR]
-http://127.0.0.1:6878/ace/getstream?id=edb507e38394d614c9ff55805c9d354ae13210bc
-#EXTINF:-1 tvg-name="SPORTDIGITAL" group-title="Canlı Maç",20:00 | Germany Bundesliga | Nice vs Toulouse | SPORTDIGITAL [DE]
-http://127.0.0.1:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
-#EXTINF:-1 tvg-name="BEIN SPORTS 4" group-title="Canlı Maç",20:00 | Germany Bundesliga | Nice vs Toulouse | BEIN SPORTS 4 [TR]
-http://127.0.0.1:6878/ace/getstream?id=7683cd0cbacf55fa8b39c363219ffba1bc47cf9d
-#EXTINF:-1 tvg-name="BEIN SPORTS XTRA N" group-title="Canlı Maç",20:00 | Germany Bundesliga | Nice vs Toulouse | BEIN SPORTS XTRA N [ES]
-http://127.0.0.1:6878/ace/getstream?id=e8e459656f964f601ad4bcda8b81a43ba41c68f9
-#EXTINF:-1 tvg-name="BEIN SPORTS 2" group-title="Canlı Maç",20:00 | Turkey Super Lig | Amed SK vs Goztepe | BEIN SPORTS 2 [TR]
-http://127.0.0.1:6878/ace/getstream?id=48bee10b883f17c7186d60f1e8022dca0ba41a05
-#EXTINF:-1 tvg-name="BEIN SPORTS 1" group-title="Canlı Maç",20:00 | Turkey Super Lig | Kasimpasa vs Fenerbahce | BEIN SPORTS 1 [TR]
+#EXTINF:-1 tvg-name="BEIN SPORTS 1" group-title="Canlı Maç",13:30 | Turkey Super Lig | Konyaspor vs Eyupspor | BEIN SPORTS 1 [TR]
 http://127.0.0.1:6878/ace/getstream?id=118416583faa3fb4f03800173429b6b844b43a52
-#EXTINF:-1 tvg-name="MATCH! FOOTBALL 3" group-title="Canlı Maç",20:00 | Turkey Super Lig | Kasimpasa vs Fenerbahce | MATCH! FOOTBALL 3 [RU]
-http://127.0.0.1:6878/ace/getstream?id=b6baa046075d82da300fc1b16de96067a8b9540e
-#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",20:30 | Germany Bundesliga 2 | Energie Cottbus vs Holstein Kiel | ELEVEN DAZN 1 [PT]
-http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-name="ELEVEN SPORTS 4" group-title="Canlı Maç",20:30 | Germany Bundesliga 2 | Energie Cottbus vs Holstein Kiel | ELEVEN SPORTS 4 [PL]
+#EXTINF:-1 tvg-name="SKY SPORT 2" group-title="Canlı Maç",15:00 | Germany Bundesliga 2 | Karlsruher SC vs Dynamo Dresden | SKY SPORT 2 [DE]
+http://127.0.0.1:6878/ace/getstream?id=fc9f1f580da8f641a5991d44b399982a3a069f69
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 4" group-title="Canlı Maç",15:00 | Germany Bundesliga 2 | Karlsruher SC vs Dynamo Dresden | ELEVEN SPORTS 4 [PL]
 http://127.0.0.1:6878/ace/getstream?id=458a0ddd7d193f6d2750cd14d03a47f47a808e09
-#EXTINF:-1 tvg-name="ELEVEN SPORTS 3" group-title="Canlı Maç",20:30 | Germany Bundesliga 2 | Nurnberg vs Osnabruck | ELEVEN SPORTS 3 [PL]
+#EXTINF:-1 tvg-name="ELEVEN DAZN 3" group-title="Canlı Maç",15:00 | Germany Bundesliga 2 | St Pauli vs Hertha BSC | ELEVEN DAZN 3 [PT]
+http://127.0.0.1:6878/ace/getstream?id=dae7d1251f069516cc0a9c8f15f6639d2a17df1e
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 3" group-title="Canlı Maç",15:00 | Germany Bundesliga 2 | St Pauli vs Hertha BSC | ELEVEN SPORTS 3 [PL]
 http://127.0.0.1:6878/ace/getstream?id=b146ee4b6e16c9df58e27bd02ffd6cea840ff212
-#EXTINF:-1 tvg-name="DAZN 1 BAR 1" group-title="Canlı Maç",20:30 | Italy Serie A | Frosinone vs Lazio | DAZN 1 BAR 1 [DE]
-http://127.0.0.1:6878/ace/getstream?id=897e73c9d578848f596585314ecb9ae067c0e229
-#EXTINF:-1 tvg-name="DAZN 1 BAR 2" group-title="Canlı Maç",20:30 | Italy Serie A | Frosinone vs Lazio | DAZN 1 BAR 2 [DE]
-http://127.0.0.1:6878/ace/getstream?id=d0a5eb107ed5d70f542e7483e2d0f9068b15f6c4
-#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",20:30 | Italy Serie A | Frosinone vs Lazio | ZIGGO SPORT 2 [NL]
-http://127.0.0.1:6878/ace/getstream?id=868a6187d6aeec65ded84bd777814c9f7b7a9027
-#EXTINF:-1 tvg-name="ELEVEN SPORTS 1" group-title="Canlı Maç",20:30 | Italy Serie A | Frosinone vs Lazio | ELEVEN SPORTS 1 [PL]
+#EXTINF:-1 tvg-name="SKY SPORT 2" group-title="Canlı Maç",15:00 | Germany Bundesliga 2 | Wolfsburg vs Arminia Bielefeld | SKY SPORT 2 [DE]
+http://127.0.0.1:6878/ace/getstream?id=fc9f1f580da8f641a5991d44b399982a3a069f69
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 1" group-title="Canlı Maç",15:00 | Germany Bundesliga 2 | Wolfsburg vs Arminia Bielefeld | ELEVEN SPORTS 1 [PL]
 http://127.0.0.1:6878/ace/getstream?id=7ac2d74ef6df9d15012992d7e0e635a95f58c652
-#EXTINF:-1 tvg-name="ELEVEN SPORTS 1 (2)" group-title="Canlı Maç",20:30 | Italy Serie A | Frosinone vs Lazio | ELEVEN SPORTS 1 (2) [PL]
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 1 (2)" group-title="Canlı Maç",15:00 | Germany Bundesliga 2 | Wolfsburg vs Arminia Bielefeld | ELEVEN SPORTS 1 (2) [PL]
 http://127.0.0.1:6878/ace/getstream?id=14407b00d454cb7dc0d70aa26e8bbc554f457f00
-#EXTINF:-1 tvg-name="MATCH!" group-title="Canlı Maç",20:30 | Italy Serie A | Frosinone vs Lazio | MATCH! [RU]
-http://127.0.0.1:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-#EXTINF:-1 tvg-name="MATCH! FOOTBALL 1" group-title="Canlı Maç",20:30 | Italy Serie A | Frosinone vs Lazio | MATCH! FOOTBALL 1 [RU]
-http://127.0.0.1:6878/ace/getstream?id=b28db77c5084da7993395d77df96c30bb134f0a9
-#EXTINF:-1 tvg-name="ESPN 2" group-title="Canlı Maç",22:00 | Netherlands Eredivisie | Telstar vs Willem II | ESPN 2 [NL]
-http://127.0.0.1:6878/ace/getstream?id=3e0ba6867173f345d482d80c771f1a5dc3b37e63
-#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",22:30 | Germany Bundesliga | Bayern Munchen vs Werder Bremen | ELEVEN DAZN 1 [PT]
-http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-name="SKY SPORT 1" group-title="Canlı Maç",22:30 | Germany Bundesliga | Bayern Munchen vs Werder Bremen | SKY SPORT 1 [DE]
-http://127.0.0.1:6878/ace/getstream?id=38d8789a448dd0eaf99e0274b555974e4e8f3f3b
-#EXTINF:-1 tvg-name="SKY SPORT 1 (2)" group-title="Canlı Maç",22:30 | Germany Bundesliga | Bayern Munchen vs Werder Bremen | SKY SPORT 1 (2) [DE]
-http://127.0.0.1:6878/ace/getstream?id=7c12288663069a12aff58f3f62e8ea47ab78c65d
-#EXTINF:-1 tvg-name="ELEVEN SPORTS 2" group-title="Canlı Maç",22:30 | Germany Bundesliga | Bayern Munchen vs Werder Bremen | ELEVEN SPORTS 2 [PL]
-http://127.0.0.1:6878/ace/getstream?id=54a4a28882d3cae1ca19de5d4b022ebea40351f9
-#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",22:30 | Germany Bundesliga | Bayern Munchen vs Werder Bremen | SETANTA 1 [UA]
-http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
-#EXTINF:-1 tvg-name="SPORTDIGITAL" group-title="Canlı Maç",22:45 | Germany Bundesliga | Oberlauterbach vs Strasbourg | SPORTDIGITAL [DE]
-http://127.0.0.1:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
-#EXTINF:-1 tvg-name="BEIN SPORTS 4" group-title="Canlı Maç",22:45 | Germany Bundesliga | Oberlauterbach vs Strasbourg | BEIN SPORTS 4 [TR]
-http://127.0.0.1:6878/ace/getstream?id=7683cd0cbacf55fa8b39c363219ffba1bc47cf9d
-#EXTINF:-1 tvg-name="BEIN SPORTS XTRA N" group-title="Canlı Maç",22:45 | Germany Bundesliga | Stade Bordelais vs Lorient | BEIN SPORTS XTRA N [ES]
-http://127.0.0.1:6878/ace/getstream?id=e8e459656f964f601ad4bcda8b81a43ba41c68f9
-#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Canlı Maç",22:45 | Germany Bundesliga | Stade Bordelais vs Lorient | BEIN SPORTS 3 [TR]
-http://127.0.0.1:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
-#EXTINF:-1 tvg-name="TNT SPORT 3" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | TNT SPORT 3 [GB]
-http://127.0.0.1:6878/ace/getstream?id=5f966c123759de46dff29c379266b7a403452033
-#EXTINF:-1 tvg-name="TNT SPORT 3 (2)" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | TNT SPORT 3 (2) [GB]
-http://127.0.0.1:6878/ace/getstream?id=d57ebd44296b0c92c0661cc964e737a54b852cec
-#EXTINF:-1 tvg-name="M+ VAMOS 1" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | M+ VAMOS 1 [ES]
-http://127.0.0.1:6878/ace/getstream?id=efe6240756d0daaf1555b354d11f7c7307377069
-#EXTINF:-1 tvg-name="M+ VAMOS 2" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | M+ VAMOS 2 [ES]
-http://127.0.0.1:6878/ace/getstream?id=9e26e6ec53fe2b35dcf0daac5effde7fa58aa4a6
-#EXTINF:-1 tvg-name="DAZN 1 BAR 1" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | DAZN 1 BAR 1 [DE]
-http://127.0.0.1:6878/ace/getstream?id=897e73c9d578848f596585314ecb9ae067c0e229
-#EXTINF:-1 tvg-name="DAZN 1 BAR 2" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | DAZN 1 BAR 2 [DE]
-http://127.0.0.1:6878/ace/getstream?id=d0a5eb107ed5d70f542e7483e2d0f9068b15f6c4
-#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | ZIGGO SPORT 2 [NL]
-http://127.0.0.1:6878/ace/getstream?id=868a6187d6aeec65ded84bd777814c9f7b7a9027
-#EXTINF:-1 tvg-name="ELEVEN SPORTS 1" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | ELEVEN SPORTS 1 [PL]
-http://127.0.0.1:6878/ace/getstream?id=7ac2d74ef6df9d15012992d7e0e635a95f58c652
-#EXTINF:-1 tvg-name="ELEVEN SPORTS 1 (2)" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | ELEVEN SPORTS 1 (2) [PL]
-http://127.0.0.1:6878/ace/getstream?id=14407b00d454cb7dc0d70aa26e8bbc554f457f00
-#EXTINF:-1 tvg-name="MATCH!" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | MATCH! [RU]
-http://127.0.0.1:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
-#EXTINF:-1 tvg-name="MATCH! FOOTBALL 1" group-title="Canlı Maç",22:45 | Italy Serie A | Lecce vs Internazionale | MATCH! FOOTBALL 1 [RU]
-http://127.0.0.1:6878/ace/getstream?id=b28db77c5084da7993395d77df96c30bb134f0a9
-#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",23:00 | England Championship | West Bromwich Albion vs Sheffield United | SKY SPORTS MAIN EVENT 1 [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",15:30 | England Championship | Birmingham City vs West Ham United | SKY SPORTS MAIN EVENT 1 [GB]
 http://127.0.0.1:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",23:00 | England Championship | West Bromwich Albion vs Sheffield United | SKY SPORTS MAIN EVENT 2 [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",15:30 | England Championship | Birmingham City vs West Ham United | SKY SPORTS MAIN EVENT 2 [GB]
 http://127.0.0.1:6878/ace/getstream?id=78266c15035d0ad8cbc58f821733931e1de434ab
-#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 1" group-title="Canlı Maç",23:00 | England Championship | West Bromwich Albion vs Sheffield United | SKY SPORTS FOOTBALL 1 [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 1" group-title="Canlı Maç",15:30 | England Championship | Birmingham City vs West Ham United | SKY SPORTS FOOTBALL 1 [GB]
 http://127.0.0.1:6878/ace/getstream?id=8dbe2d515e9131fa311353537736f8c94be9b26d
-#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 2" group-title="Canlı Maç",23:00 | England Championship | West Bromwich Albion vs Sheffield United | SKY SPORTS FOOTBALL 2 [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 2" group-title="Canlı Maç",15:30 | England Championship | Birmingham City vs West Ham United | SKY SPORTS FOOTBALL 2 [GB]
 http://127.0.0.1:6878/ace/getstream?id=54de746f7823812312b4000422618465f7d58f87
-#EXTINF:-1 tvg-name="BEIN SPORTS 1" group-title="Canlı Maç",23:00 | Germany Bundesliga | Pontarlier vs SaintEtienne | BEIN SPORTS 1 [FR]
+#EXTINF:-1 tvg-name="SETANTA 2" group-title="Canlı Maç",15:30 | England Championship | Birmingham City vs West Ham United | SETANTA 2 [UA]
+http://127.0.0.1:6878/ace/getstream?id=f6d68cfa8694f814983f2a5757f4e0c4964b880c
+#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",15:30 | England Premier League | Brentford vs Newcastle United | ELEVEN DAZN 1 [PT]
+http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-name="TNT SPORT 1" group-title="Canlı Maç",15:30 | England Premier League | Brentford vs Newcastle United | TNT SPORT 1 [GB]
+http://127.0.0.1:6878/ace/getstream?id=19c5c13a8e7273d78d53fdaea3deaf1b80e938fa
+#EXTINF:-1 tvg-name="TNT SPORT 1 (2)" group-title="Canlı Maç",15:30 | England Premier League | Brentford vs Newcastle United | TNT SPORT 1 (2) [GB]
+http://127.0.0.1:6878/ace/getstream?id=efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
+#EXTINF:-1 tvg-name="DAZN 1" group-title="Canlı Maç",15:30 | England Premier League | Brentford vs Newcastle United | DAZN 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=96f210203f717600f696ba5b64faa1b5bb30be68
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Canlı Maç",15:30 | England Premier League | Brentford vs Newcastle United | BEIN SPORTS 3 [TR]
+http://127.0.0.1:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
+#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",15:30 | England Premier League | Brentford vs Newcastle United | SETANTA 1 [UA]
+http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
+#EXTINF:-1 tvg-name="ELEVEN DAZN 2" group-title="Canlı Maç",16:00 | Spain La Liga | Sevilla vs Racing Santander | ELEVEN DAZN 2 [PT]
+http://127.0.0.1:6878/ace/getstream?id=d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 tvg-name="DAZN LALIGA 1" group-title="Canlı Maç",16:00 | Spain La Liga | Sevilla vs Racing Santander | DAZN LALIGA 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=edc3ebf08cac569abd9dcf42c1ae879bbc24943a
+#EXTINF:-1 tvg-name="DAZN LALIGA 2" group-title="Canlı Maç",16:00 | Spain La Liga | Sevilla vs Racing Santander | DAZN LALIGA 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=a951af0e70464000f258365ec18400024ab54f60
+#EXTINF:-1 tvg-name="DAZN LALIGA 3" group-title="Canlı Maç",16:00 | Spain La Liga | Sevilla vs Racing Santander | DAZN LALIGA 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=f7ceb319b8dc105714a8a6cbdee9c83ee11ad861
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",16:00 | Spain La Liga | Sevilla vs Racing Santander | ZIGGO SPORT 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=868a6187d6aeec65ded84bd777814c9f7b7a9027
+#EXTINF:-1 tvg-name="MATCH! FOOTBALL 2" group-title="Canlı Maç",16:00 | Spain La Liga | Sevilla vs Racing Santander | MATCH! FOOTBALL 2 [RU]
+http://127.0.0.1:6878/ace/getstream?id=ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-name="HYPERMOTION" group-title="Canlı Maç",16:00 | Spain Segunda Division | Sabadell vs Las Palmas | HYPERMOTION [ES]
+http://127.0.0.1:6878/ace/getstream?id=160b6e07462039749be6688dc6d98d6fa75ca618
+#EXTINF:-1 tvg-name="BEIN SPORTS 1" group-title="Canlı Maç",16:00 | Turkey Super Lig | Istanbul Basaksehir vs BB Erzurumspor | BEIN SPORTS 1 [TR]
+http://127.0.0.1:6878/ace/getstream?id=118416583faa3fb4f03800173429b6b844b43a52
+#EXTINF:-1 tvg-name="ZIGGO SPORT 1" group-title="Canlı Maç",17:00 | Italy Serie A | Sassuolo vs Parma | ZIGGO SPORT 1 [NL]
+http://127.0.0.1:6878/ace/getstream?id=fcd7621df513f600652b4813d5d8fd1daed60058
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",17:00 | Italy Serie A | Sassuolo vs Parma | ZIGGO SPORT 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=8e475c8b9f12270c524f88f5659cc6811fc1399c
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 2" group-title="Canlı Maç",17:00 | Italy Serie A | Sassuolo vs Parma | ELEVEN SPORTS 2 [PL]
+http://127.0.0.1:6878/ace/getstream?id=54a4a28882d3cae1ca19de5d4b022ebea40351f9
+#EXTINF:-1 tvg-name="MATCH! FOOTBALL 1" group-title="Canlı Maç",17:00 | Italy Serie A | Sassuolo vs Parma | MATCH! FOOTBALL 1 [RU]
+http://127.0.0.1:6878/ace/getstream?id=b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 tvg-name="DAZN 1 BAR 1" group-title="Canlı Maç",17:30 | Germany Bundesliga | Augsburg vs Paderborn | DAZN 1 BAR 1 [DE]
+http://127.0.0.1:6878/ace/getstream?id=897e73c9d578848f596585314ecb9ae067c0e229
+#EXTINF:-1 tvg-name="DAZN 1 BAR 2" group-title="Canlı Maç",17:30 | Germany Bundesliga | Augsburg vs Paderborn | DAZN 1 BAR 2 [DE]
+http://127.0.0.1:6878/ace/getstream?id=d0a5eb107ed5d70f542e7483e2d0f9068b15f6c4
+#EXTINF:-1 tvg-name="ELEVEN DAZN 3" group-title="Canlı Maç",17:30 | Germany Bundesliga | Bayer Leverkusen vs Eintracht Frankfurt | ELEVEN DAZN 3 [PT]
+http://127.0.0.1:6878/ace/getstream?id=dae7d1251f069516cc0a9c8f15f6639d2a17df1e
+#EXTINF:-1 tvg-name="DAZN 1 BAR 1" group-title="Canlı Maç",17:30 | Germany Bundesliga | Bayer Leverkusen vs Eintracht Frankfurt | DAZN 1 BAR 1 [DE]
+http://127.0.0.1:6878/ace/getstream?id=897e73c9d578848f596585314ecb9ae067c0e229
+#EXTINF:-1 tvg-name="DAZN 1 BAR 2" group-title="Canlı Maç",17:30 | Germany Bundesliga | Bayer Leverkusen vs Eintracht Frankfurt | DAZN 1 BAR 2 [DE]
+http://127.0.0.1:6878/ace/getstream?id=d0a5eb107ed5d70f542e7483e2d0f9068b15f6c4
+#EXTINF:-1 tvg-name="SKY SPORT 1" group-title="Canlı Maç",17:30 | Germany Bundesliga | Bayer Leverkusen vs Eintracht Frankfurt | SKY SPORT 1 [DE]
+http://127.0.0.1:6878/ace/getstream?id=38d8789a448dd0eaf99e0274b555974e4e8f3f3b
+#EXTINF:-1 tvg-name="SKY SPORT 1 (2)" group-title="Canlı Maç",17:30 | Germany Bundesliga | Bayer Leverkusen vs Eintracht Frankfurt | SKY SPORT 1 (2) [DE]
+http://127.0.0.1:6878/ace/getstream?id=7c12288663069a12aff58f3f62e8ea47ab78c65d
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 1" group-title="Canlı Maç",17:30 | Germany Bundesliga | Bayer Leverkusen vs Eintracht Frankfurt | ELEVEN SPORTS 1 [PL]
+http://127.0.0.1:6878/ace/getstream?id=7ac2d74ef6df9d15012992d7e0e635a95f58c652
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 1 (2)" group-title="Canlı Maç",17:30 | Germany Bundesliga | Bayer Leverkusen vs Eintracht Frankfurt | ELEVEN SPORTS 1 (2) [PL]
+http://127.0.0.1:6878/ace/getstream?id=14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 tvg-name="DAZN 1 BAR 1" group-title="Canlı Maç",17:30 | Germany Bundesliga | Elversberg vs Hamburger SV | DAZN 1 BAR 1 [DE]
+http://127.0.0.1:6878/ace/getstream?id=897e73c9d578848f596585314ecb9ae067c0e229
+#EXTINF:-1 tvg-name="DAZN 1 BAR 2" group-title="Canlı Maç",17:30 | Germany Bundesliga | Elversberg vs Hamburger SV | DAZN 1 BAR 2 [DE]
+http://127.0.0.1:6878/ace/getstream?id=d0a5eb107ed5d70f542e7483e2d0f9068b15f6c4
+#EXTINF:-1 tvg-name="DAZN 1 BAR 1" group-title="Canlı Maç",17:30 | Germany Bundesliga | Mainz 05 vs Koln | DAZN 1 BAR 1 [DE]
+http://127.0.0.1:6878/ace/getstream?id=897e73c9d578848f596585314ecb9ae067c0e229
+#EXTINF:-1 tvg-name="DAZN 1 BAR 2" group-title="Canlı Maç",17:30 | Germany Bundesliga | Mainz 05 vs Koln | DAZN 1 BAR 2 [DE]
+http://127.0.0.1:6878/ace/getstream?id=d0a5eb107ed5d70f542e7483e2d0f9068b15f6c4
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 4" group-title="Canlı Maç",17:30 | Germany Bundesliga | Mainz 05 vs Koln | ELEVEN SPORTS 4 [PL]
+http://127.0.0.1:6878/ace/getstream?id=458a0ddd7d193f6d2750cd14d03a47f47a808e09
+#EXTINF:-1 tvg-name="ELEVEN DAZN 4" group-title="Canlı Maç",18:00 | England Premier League | AFC Bournemouth vs Coventry City | ELEVEN DAZN 4 [PT]
+http://127.0.0.1:6878/ace/getstream?id=0f32c0131a2d9444996410801f4e18b04384db98
+#EXTINF:-1 tvg-name="DAZN 3" group-title="Canlı Maç",18:00 | England Premier League | AFC Bournemouth vs Coventry City | DAZN 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=622f08c5810d3a8bd062cef29ea8d06f197c3273
+#EXTINF:-1 tvg-name="DAZN 2" group-title="Canlı Maç",18:00 | England Premier League | Leeds United vs Fulham | DAZN 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=6666989340576bd7bdeacfad0b3a6c375624bbbb
+#EXTINF:-1 tvg-name="DAZN 2 (2)" group-title="Canlı Maç",18:00 | England Premier League | Leeds United vs Fulham | DAZN 2 (2) [ES]
+http://127.0.0.1:6878/ace/getstream?id=9987551219ce919398243fe96fb19108a50922a7
+#EXTINF:-1 tvg-name="BEIN SPORTS 4" group-title="Canlı Maç",18:00 | England Premier League | Leeds United vs Fulham | BEIN SPORTS 4 [TR]
+http://127.0.0.1:6878/ace/getstream?id=7683cd0cbacf55fa8b39c363219ffba1bc47cf9d
+#EXTINF:-1 tvg-name="SETANTA 2" group-title="Canlı Maç",18:00 | England Premier League | Leeds United vs Fulham | SETANTA 2 [UA]
+http://127.0.0.1:6878/ace/getstream?id=f6d68cfa8694f814983f2a5757f4e0c4964b880c
+#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",18:00 | England Premier League | Manchester City vs Hull City | ELEVEN DAZN 1 [PT]
+http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-name="DAZN 1" group-title="Canlı Maç",18:00 | England Premier League | Manchester City vs Hull City | DAZN 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=96f210203f717600f696ba5b64faa1b5bb30be68
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Canlı Maç",18:00 | England Premier League | Manchester City vs Hull City | BEIN SPORTS 3 [TR]
+http://127.0.0.1:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
+#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",18:00 | England Premier League | Manchester City vs Hull City | SETANTA 1 [UA]
+http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
+#EXTINF:-1 tvg-name="ELEVEN DAZN 2" group-title="Canlı Maç",18:15 | Spain La Liga | Valencia vs Espanyol | ELEVEN DAZN 2 [PT]
+http://127.0.0.1:6878/ace/getstream?id=d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 tvg-name="M. LALIGA 1" group-title="Canlı Maç",18:15 | Spain La Liga | Valencia vs Espanyol | M. LALIGA 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=5f30c92b168b4d25fc45661dd411f1f6e0fca496
+#EXTINF:-1 tvg-name="M. LALIGA 2" group-title="Canlı Maç",18:15 | Spain La Liga | Valencia vs Espanyol | M. LALIGA 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=ebd2accf5e9ccf2a83427460d6e1ee3d910bfc81
+#EXTINF:-1 tvg-name="M. LALIGA 3" group-title="Canlı Maç",18:15 | Spain La Liga | Valencia vs Espanyol | M. LALIGA 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=d95d52a6bf9d9390cfe46479a85f6f8d92710b0d
+#EXTINF:-1 tvg-name="M. LALIGA 4" group-title="Canlı Maç",18:15 | Spain La Liga | Valencia vs Espanyol | M. LALIGA 4 [ES]
+http://127.0.0.1:6878/ace/getstream?id=dabfb6a8a93a065f8be22d85668e399840e645d1
+#EXTINF:-1 tvg-name="M. LALIGA 5" group-title="Canlı Maç",18:15 | Spain La Liga | Valencia vs Espanyol | M. LALIGA 5 [ES]
+http://127.0.0.1:6878/ace/getstream?id=a945905060f3d10242ca8c75144ae0264dfa0a87
+#EXTINF:-1 tvg-name="DAZN 2 BAR" group-title="Canlı Maç",18:15 | Spain La Liga | Valencia vs Espanyol | DAZN 2 BAR [DE]
+http://127.0.0.1:6878/ace/getstream?id=12ea555d431dbe51fc8e4ca745aec09fe22a4865
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",18:15 | Spain La Liga | Valencia vs Espanyol | ZIGGO SPORT 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=868a6187d6aeec65ded84bd777814c9f7b7a9027
+#EXTINF:-1 tvg-name="MATCH! FOOTBALL 2" group-title="Canlı Maç",18:15 | Spain La Liga | Valencia vs Espanyol | MATCH! FOOTBALL 2 [RU]
+http://127.0.0.1:6878/ace/getstream?id=ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-name="HYPERMOTION" group-title="Canlı Maç",18:15 | Spain Segunda Division | Ceuta vs Eibar | HYPERMOTION [ES]
+http://127.0.0.1:6878/ace/getstream?id=160b6e07462039749be6688dc6d98d6fa75ca618
+#EXTINF:-1 tvg-name="ESPN 1" group-title="Canlı Maç",18:30 | Germany Bundesliga 2 | VVV vs Utrecht II | ESPN 1 [NL]
+http://127.0.0.1:6878/ace/getstream?id=79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
+#EXTINF:-1 tvg-name="ESPN 2" group-title="Canlı Maç",18:30 | Netherlands Eredivisie | Excelsior vs AZ | ESPN 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=3e0ba6867173f345d482d80c771f1a5dc3b37e63
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES 2" group-title="Canlı Maç",19:00 | Saudi Arabia Saudi Super Cup | Al Quadisiya vs AlAhli | M+ LIGA DE CAMPEONES 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=d028f529a5202fb10632283acae9be8b70d9dd8b
+#EXTINF:-1 tvg-name="FOX SPORTS 2" group-title="Canlı Maç",19:00 | Saudi Arabia Saudi Super Cup | Al Quadisiya vs AlAhli | FOX SPORTS 2 [US]
+http://127.0.0.1:6878/ace/getstream?id=cba8d369eac629b577750edb90370cd1c5fb03b7
+#EXTINF:-1 tvg-name="SPORTDIGITAL" group-title="Canlı Maç",19:00 | Saudi Arabia Saudi Super Cup | Al Quadisiya vs AlAhli | SPORTDIGITAL [DE]
+http://127.0.0.1:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
+#EXTINF:-1 tvg-name="BEIN SPORTS 1" group-title="Canlı Maç",19:00 | Turkey Super Lig | Galatasaray vs Alanyaspor | BEIN SPORTS 1 [TR]
+http://127.0.0.1:6878/ace/getstream?id=118416583faa3fb4f03800173429b6b844b43a52
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Canlı Maç",19:00 | Turkey Super Lig | Galatasaray vs Alanyaspor | BEIN SPORTS 3 [FR]
+http://127.0.0.1:6878/ace/getstream?id=731bd3336ec0986ff9100efe40dbaf1473a22cf8
+#EXTINF:-1 tvg-name="MATCH! FOOTBALL 3" group-title="Canlı Maç",19:00 | Turkey Super Lig | Galatasaray vs Alanyaspor | MATCH! FOOTBALL 3 [RU]
+http://127.0.0.1:6878/ace/getstream?id=b6baa046075d82da300fc1b16de96067a8b9540e
+#EXTINF:-1 tvg-name="BEIN SPORTS XTRA N" group-title="Canlı Maç",20:00 | Germany Bundesliga | Lannion vs Le Mans | BEIN SPORTS XTRA N [ES]
+http://127.0.0.1:6878/ace/getstream?id=e8e459656f964f601ad4bcda8b81a43ba41c68f9
+#EXTINF:-1 tvg-name="BEIN SPORTS 4" group-title="Canlı Maç",20:00 | Germany Bundesliga | Lannion vs Le Mans | BEIN SPORTS 4 [TR]
+http://127.0.0.1:6878/ace/getstream?id=7683cd0cbacf55fa8b39c363219ffba1bc47cf9d
+#EXTINF:-1 tvg-name="ZIGGO SPORT 1" group-title="Canlı Maç",20:00 | Italy Serie A | Milan vs Como | ZIGGO SPORT 1 [NL]
+http://127.0.0.1:6878/ace/getstream?id=fcd7621df513f600652b4813d5d8fd1daed60058
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",20:00 | Italy Serie A | Milan vs Como | ZIGGO SPORT 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=8e475c8b9f12270c524f88f5659cc6811fc1399c
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 1" group-title="Canlı Maç",20:00 | Italy Serie A | Milan vs Como | ELEVEN SPORTS 1 [PL]
+http://127.0.0.1:6878/ace/getstream?id=7ac2d74ef6df9d15012992d7e0e635a95f58c652
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 1 (2)" group-title="Canlı Maç",20:00 | Italy Serie A | Milan vs Como | ELEVEN SPORTS 1 (2) [PL]
+http://127.0.0.1:6878/ace/getstream?id=14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 tvg-name="MATCH!" group-title="Canlı Maç",20:00 | Italy Serie A | Milan vs Como | MATCH! [RU]
+http://127.0.0.1:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-name="MATCH! FOOTBALL 1" group-title="Canlı Maç",20:00 | Italy Serie A | Milan vs Como | MATCH! FOOTBALL 1 [RU]
+http://127.0.0.1:6878/ace/getstream?id=b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",20:30 | England Premier League | Liverpool vs Tottenham Hotspur | ELEVEN DAZN 1 [PT]
+http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-name="SKY SPORTS PREMIER" group-title="Canlı Maç",20:30 | England Premier League | Liverpool vs Tottenham Hotspur | SKY SPORTS PREMIER [GB]
+http://127.0.0.1:6878/ace/getstream?id=ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",20:30 | England Premier League | Liverpool vs Tottenham Hotspur | SKY SPORTS MAIN EVENT 1 [GB]
+http://127.0.0.1:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",20:30 | England Premier League | Liverpool vs Tottenham Hotspur | SKY SPORTS MAIN EVENT 2 [GB]
+http://127.0.0.1:6878/ace/getstream?id=78266c15035d0ad8cbc58f821733931e1de434ab
+#EXTINF:-1 tvg-name="MOVISTAR PLUS+" group-title="Canlı Maç",20:30 | England Premier League | Liverpool vs Tottenham Hotspur | MOVISTAR PLUS+ [ES]
+http://127.0.0.1:6878/ace/getstream?id=fa931cbc87dc9d66fdd30a9644e054b403960056
+#EXTINF:-1 tvg-name="DAZN 1" group-title="Canlı Maç",20:30 | England Premier League | Liverpool vs Tottenham Hotspur | DAZN 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=96f210203f717600f696ba5b64faa1b5bb30be68
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES" group-title="Canlı Maç",20:30 | England Premier League | Liverpool vs Tottenham Hotspur | M+ LIGA DE CAMPEONES [ES]
+http://127.0.0.1:6878/ace/getstream?id=8439aeefc122429d6de62373e8580f6e71479c4c
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Canlı Maç",20:30 | England Premier League | Liverpool vs Tottenham Hotspur | BEIN SPORTS 3 [TR]
+http://127.0.0.1:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
+#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",20:30 | England Premier League | Liverpool vs Tottenham Hotspur | SETANTA 1 [UA]
+http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
+#EXTINF:-1 tvg-name="ELEVEN DAZN 3" group-title="Canlı Maç",20:30 | Germany Bundesliga | RB Leipzig vs Borussia Dortmund | ELEVEN DAZN 3 [PT]
+http://127.0.0.1:6878/ace/getstream?id=dae7d1251f069516cc0a9c8f15f6639d2a17df1e
+#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 1" group-title="Canlı Maç",20:30 | Germany Bundesliga | RB Leipzig vs Borussia Dortmund | SKY SPORTS FOOTBALL 1 [GB]
+http://127.0.0.1:6878/ace/getstream?id=8dbe2d515e9131fa311353537736f8c94be9b26d
+#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 2" group-title="Canlı Maç",20:30 | Germany Bundesliga | RB Leipzig vs Borussia Dortmund | SKY SPORTS FOOTBALL 2 [GB]
+http://127.0.0.1:6878/ace/getstream?id=54de746f7823812312b4000422618465f7d58f87
+#EXTINF:-1 tvg-name="SKY SPORT 1" group-title="Canlı Maç",20:30 | Germany Bundesliga | RB Leipzig vs Borussia Dortmund | SKY SPORT 1 [DE]
+http://127.0.0.1:6878/ace/getstream?id=38d8789a448dd0eaf99e0274b555974e4e8f3f3b
+#EXTINF:-1 tvg-name="SKY SPORT 1 (2)" group-title="Canlı Maç",20:30 | Germany Bundesliga | RB Leipzig vs Borussia Dortmund | SKY SPORT 1 (2) [DE]
+http://127.0.0.1:6878/ace/getstream?id=7c12288663069a12aff58f3f62e8ea47ab78c65d
+#EXTINF:-1 tvg-name="BEIN SPORTS 2" group-title="Canlı Maç",20:30 | Germany Bundesliga | RB Leipzig vs Borussia Dortmund | BEIN SPORTS 2 [FR]
+http://127.0.0.1:6878/ace/getstream?id=edb507e38394d614c9ff55805c9d354ae13210bc
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 2" group-title="Canlı Maç",20:30 | Germany Bundesliga | RB Leipzig vs Borussia Dortmund | ELEVEN SPORTS 2 [PL]
+http://127.0.0.1:6878/ace/getstream?id=54a4a28882d3cae1ca19de5d4b022ebea40351f9
+#EXTINF:-1 tvg-name="SETANTA 2" group-title="Canlı Maç",20:30 | Germany Bundesliga | RB Leipzig vs Borussia Dortmund | SETANTA 2 [UA]
+http://127.0.0.1:6878/ace/getstream?id=f6d68cfa8694f814983f2a5757f4e0c4964b880c
+#EXTINF:-1 tvg-name="ELEVEN DAZN 2" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | ELEVEN DAZN 2 [PT]
+http://127.0.0.1:6878/ace/getstream?id=d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
+#EXTINF:-1 tvg-name="PREMIER SPORT 2" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | PREMIER SPORT 2 [GB]
+http://127.0.0.1:6878/ace/getstream?id=4903ca695edb64bc72ae29eb85a5333ba0139537
+#EXTINF:-1 tvg-name="PREMIER SPORT 2 (2)" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | PREMIER SPORT 2 (2) [GB]
+http://127.0.0.1:6878/ace/getstream?id=086e4c7ccc0b80e2960a553d04dac1024c7787b9
+#EXTINF:-1 tvg-name="M. LALIGA 1" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | M. LALIGA 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=5f30c92b168b4d25fc45661dd411f1f6e0fca496
+#EXTINF:-1 tvg-name="M. LALIGA 2" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | M. LALIGA 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=ebd2accf5e9ccf2a83427460d6e1ee3d910bfc81
+#EXTINF:-1 tvg-name="M. LALIGA 3" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | M. LALIGA 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=d95d52a6bf9d9390cfe46479a85f6f8d92710b0d
+#EXTINF:-1 tvg-name="M. LALIGA 4" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | M. LALIGA 4 [ES]
+http://127.0.0.1:6878/ace/getstream?id=dabfb6a8a93a065f8be22d85668e399840e645d1
+#EXTINF:-1 tvg-name="M. LALIGA 5" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | M. LALIGA 5 [ES]
+http://127.0.0.1:6878/ace/getstream?id=a945905060f3d10242ca8c75144ae0264dfa0a87
+#EXTINF:-1 tvg-name="DAZN 2 BAR" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | DAZN 2 BAR [DE]
+http://127.0.0.1:6878/ace/getstream?id=12ea555d431dbe51fc8e4ca745aec09fe22a4865
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | ZIGGO SPORT 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=868a6187d6aeec65ded84bd777814c9f7b7a9027
+#EXTINF:-1 tvg-name="ZIGGO SPORT 1" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | ZIGGO SPORT 1 [NL]
+http://127.0.0.1:6878/ace/getstream?id=fcd7621df513f600652b4813d5d8fd1daed60058
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | ZIGGO SPORT 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=8e475c8b9f12270c524f88f5659cc6811fc1399c
+#EXTINF:-1 tvg-name="MATCH! FOOTBALL 2" group-title="Canlı Maç",20:30 | Spain La Liga | Osasuna vs Villarreal | MATCH! FOOTBALL 2 [RU]
+http://127.0.0.1:6878/ace/getstream?id=ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-name="HYPERMOTION" group-title="Canlı Maç",20:30 | Spain Segunda Division | Burgos vs Girona | HYPERMOTION [ES]
+http://127.0.0.1:6878/ace/getstream?id=160b6e07462039749be6688dc6d98d6fa75ca618
+#EXTINF:-1 tvg-name="HYPERMOTION 2 HD" group-title="Canlı Maç",20:30 | Spain Segunda Division | Burgos vs Girona | HYPERMOTION 2 HD [ES]
+http://127.0.0.1:6878/ace/getstream?id=2a13ef939eb2f766e9e5115ef01634980f934b81
+#EXTINF:-1 tvg-name="HYPERMOTION 2 HD" group-title="Canlı Maç",20:30 | Spain Segunda Division | Real Sociedad II vs Cordoba | HYPERMOTION 2 HD [ES]
+http://127.0.0.1:6878/ace/getstream?id=2a13ef939eb2f766e9e5115ef01634980f934b81
+#EXTINF:-1 tvg-name="HYPERMOTION" group-title="Canlı Maç",20:30 | Spain Segunda Division | Real Sociedad II vs Cordoba | HYPERMOTION [ES]
+http://127.0.0.1:6878/ace/getstream?id=160b6e07462039749be6688dc6d98d6fa75ca618
+#EXTINF:-1 tvg-name="ESPN 1" group-title="Canlı Maç",20:45 | Netherlands Eredivisie | Fortuna Sittard vs Sparta Rotterdam | ESPN 1 [NL]
+http://127.0.0.1:6878/ace/getstream?id=79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
+#EXTINF:-1 tvg-name="ESPN 2" group-title="Canlı Maç",22:00 | Germany Bundesliga 2 | Almere City vs Vitesse | ESPN 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=3e0ba6867173f345d482d80c771f1a5dc3b37e63
+#EXTINF:-1 tvg-name="SKY SPORT 2" group-title="Canlı Maç",22:30 | Germany Bundesliga 2 | Bochum vs Magdeburg | SKY SPORT 2 [DE]
+http://127.0.0.1:6878/ace/getstream?id=fc9f1f580da8f641a5991d44b399982a3a069f69
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 2" group-title="Canlı Maç",22:30 | Germany Bundesliga 2 | Bochum vs Magdeburg | ELEVEN SPORTS 2 [PL]
+http://127.0.0.1:6878/ace/getstream?id=54a4a28882d3cae1ca19de5d4b022ebea40351f9
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",22:45 | Italy Serie A | Roma vs Juventus | ZIGGO SPORT 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=868a6187d6aeec65ded84bd777814c9f7b7a9027
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 1" group-title="Canlı Maç",22:45 | Italy Serie A | Roma vs Juventus | ELEVEN SPORTS 1 [PL]
+http://127.0.0.1:6878/ace/getstream?id=7ac2d74ef6df9d15012992d7e0e635a95f58c652
+#EXTINF:-1 tvg-name="ELEVEN SPORTS 1 (2)" group-title="Canlı Maç",22:45 | Italy Serie A | Roma vs Juventus | ELEVEN SPORTS 1 (2) [PL]
+http://127.0.0.1:6878/ace/getstream?id=14407b00d454cb7dc0d70aa26e8bbc554f457f00
+#EXTINF:-1 tvg-name="MATCH! FOOTBALL 1" group-title="Canlı Maç",22:45 | Italy Serie A | Roma vs Juventus | MATCH! FOOTBALL 1 [RU]
+http://127.0.0.1:6878/ace/getstream?id=b28db77c5084da7993395d77df96c30bb134f0a9
+#EXTINF:-1 tvg-name="BEIN SPORTS 4" group-title="Canlı Maç",23:00 | Germany Bundesliga | SaintPierre Milizac vs PSG | BEIN SPORTS 4 [TR]
+http://127.0.0.1:6878/ace/getstream?id=7683cd0cbacf55fa8b39c363219ffba1bc47cf9d
+#EXTINF:-1 tvg-name="BEIN SPORTS 1" group-title="Canlı Maç",23:00 | Germany Bundesliga | SaintPierre Milizac vs PSG | BEIN SPORTS 1 [FR]
 http://127.0.0.1:6878/ace/getstream?id=bba1905fcd1c4975aec544047bf8e4cd23ce3fe0
+#EXTINF:-1 tvg-name="SPORTDIGITAL" group-title="Canlı Maç",23:00 | Germany Bundesliga | SaintPierre Milizac vs PSG | SPORTDIGITAL [DE]
+http://127.0.0.1:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
+#EXTINF:-1 tvg-name="ESPN 1" group-title="Canlı Maç",23:00 | Netherlands Eredivisie | Utrecht vs Heerenveen | ESPN 1 [NL]
+http://127.0.0.1:6878/ace/getstream?id=79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
+#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | ELEVEN DAZN 1 [PT]
+http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-name="M. LALIGA 1" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | M. LALIGA 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=5f30c92b168b4d25fc45661dd411f1f6e0fca496
+#EXTINF:-1 tvg-name="M. LALIGA 2" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | M. LALIGA 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=ebd2accf5e9ccf2a83427460d6e1ee3d910bfc81
+#EXTINF:-1 tvg-name="M. LALIGA 3" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | M. LALIGA 3 [ES]
+http://127.0.0.1:6878/ace/getstream?id=d95d52a6bf9d9390cfe46479a85f6f8d92710b0d
+#EXTINF:-1 tvg-name="M. LALIGA 4" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | M. LALIGA 4 [ES]
+http://127.0.0.1:6878/ace/getstream?id=dabfb6a8a93a065f8be22d85668e399840e645d1
+#EXTINF:-1 tvg-name="M. LALIGA 5" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | M. LALIGA 5 [ES]
+http://127.0.0.1:6878/ace/getstream?id=a945905060f3d10242ca8c75144ae0264dfa0a87
+#EXTINF:-1 tvg-name="DAZN 2 BAR" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | DAZN 2 BAR [DE]
+http://127.0.0.1:6878/ace/getstream?id=12ea555d431dbe51fc8e4ca745aec09fe22a4865
+#EXTINF:-1 tvg-name="ZIGGO SPORT 1" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | ZIGGO SPORT 1 [NL]
+http://127.0.0.1:6878/ace/getstream?id=fcd7621df513f600652b4813d5d8fd1daed60058
+#EXTINF:-1 tvg-name="ZIGGO SPORT 2" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | ZIGGO SPORT 2 [NL]
+http://127.0.0.1:6878/ace/getstream?id=8e475c8b9f12270c524f88f5659cc6811fc1399c
+#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | SETANTA 1 [UA]
+http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
+#EXTINF:-1 tvg-name="MATCH!" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | MATCH! [RU]
+http://127.0.0.1:6878/ace/getstream?id=a203f6b935a8ad8659c4c76c1d9c13afa6368ef2
+#EXTINF:-1 tvg-name="MATCH! FOOTBALL 2" group-title="Canlı Maç",23:00 | Spain La Liga | Barcelona vs Real Sociedad | MATCH! FOOTBALL 2 [RU]
+http://127.0.0.1:6878/ace/getstream?id=ffbf8c687c788d9a1a7c651e24802ee773ff3f04
+#EXTINF:-1 tvg-name="HYPERMOTION" group-title="Canlı Maç",23:00 | Spain Segunda Division | Almeria vs Real Valladolid | HYPERMOTION [ES]
+http://127.0.0.1:6878/ace/getstream?id=160b6e07462039749be6688dc6d98d6fa75ca618
+#EXTINF:-1 tvg-name="PREMIER SPORT 2" group-title="Canlı Maç",01:30 | Argentina Trofeo de Campeones de la Superliga | River Plate vs Belgrano | PREMIER SPORT 2 [GB]
+http://127.0.0.1:6878/ace/getstream?id=4903ca695edb64bc72ae29eb85a5333ba0139537
+#EXTINF:-1 tvg-name="PREMIER SPORT 2 (2)" group-title="Canlı Maç",01:30 | Argentina Trofeo de Campeones de la Superliga | River Plate vs Belgrano | PREMIER SPORT 2 (2) [GB]
+http://127.0.0.1:6878/ace/getstream?id=086e4c7ccc0b80e2960a553d04dac1024c7787b9
+#EXTINF:-1 tvg-name="M+ VAMOS 1" group-title="Canlı Maç",01:30 | Argentina Trofeo de Campeones de la Superliga | River Plate vs Belgrano | M+ VAMOS 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=efe6240756d0daaf1555b354d11f7c7307377069
+#EXTINF:-1 tvg-name="M+ VAMOS 2" group-title="Canlı Maç",01:30 | Argentina Trofeo de Campeones de la Superliga | River Plate vs Belgrano | M+ VAMOS 2 [ES]
+http://127.0.0.1:6878/ace/getstream?id=97630f86166fc60877097cd7af1dee1b895af7f6
+#EXTINF:-1 tvg-name="M+ LIGA DE CAMPEONES" group-title="Canlı Maç",01:30 | Argentina Trofeo de Campeones de la Superliga | River Plate vs Belgrano | M+ LIGA DE CAMPEONES [ES]
+http://127.0.0.1:6878/ace/getstream?id=8439aeefc122429d6de62373e8580f6e71479c4c
+#EXTINF:-1 tvg-name="SPORTDIGITAL" group-title="Canlı Maç",01:30 | Argentina Trofeo de Campeones de la Superliga | River Plate vs Belgrano | SPORTDIGITAL [DE]
+http://127.0.0.1:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
