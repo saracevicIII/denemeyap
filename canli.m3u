@@ -3,103 +3,67 @@
 http://127.0.0.1:6878/ace/getstream?id=01dcc1ea3387c2b73953efe3f52286a770737d7c
 #EXTINF:-1 tvg-name="TNT SPORT 2 (2)" group-title="Canlı Maç",10:00 | Australia ALeague | Melbourne City vs Auckland | TNT SPORT 2 (2) [GB]
 http://127.0.0.1:6878/ace/getstream?id=d63d8a57cf471394bfa9f619bbd68b01ae27a801
+#EXTINF:-1 tvg-name="TNT SPORT 1" group-title="Canlı Maç",11:00 | Australia ALeague | Sydney FC vs Macarthur | TNT SPORT 1 [GB]
+http://127.0.0.1:6878/ace/getstream?id=19c5c13a8e7273d78d53fdaea3deaf1b80e938fa
+#EXTINF:-1 tvg-name="TNT SPORT 1 (2)" group-title="Canlı Maç",11:00 | Australia ALeague | Sydney FC vs Macarthur | TNT SPORT 1 (2) [GB]
+http://127.0.0.1:6878/ace/getstream?id=efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
 #EXTINF:-1 tvg-name="TNT SPORT 1" group-title="Canlı Maç",12:00 | Australia ALeague | Adelaide United vs Central Coast Mariners | TNT SPORT 1 [GB]
 http://127.0.0.1:6878/ace/getstream?id=19c5c13a8e7273d78d53fdaea3deaf1b80e938fa
 #EXTINF:-1 tvg-name="TNT SPORT 1 (2)" group-title="Canlı Maç",12:00 | Australia ALeague | Adelaide United vs Central Coast Mariners | TNT SPORT 1 (2) [GB]
 http://127.0.0.1:6878/ace/getstream?id=efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
-#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",15:30 | England Championship | Sheffield United vs Middlesbrough | SKY SPORTS MAIN EVENT 1 [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",15:00 | Australia ALeague | Hearts vs Hibernian | SKY SPORTS MAIN EVENT 1 [GB]
 http://127.0.0.1:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",15:30 | England Championship | Sheffield United vs Middlesbrough | SKY SPORTS MAIN EVENT 2 [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",15:00 | Australia ALeague | Hearts vs Hibernian | SKY SPORTS MAIN EVENT 2 [GB]
 http://127.0.0.1:6878/ace/getstream?id=78266c15035d0ad8cbc58f821733931e1de434ab
-#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 1" group-title="Canlı Maç",15:30 | England Championship | Sheffield United vs Middlesbrough | SKY SPORTS FOOTBALL 1 [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 1" group-title="Canlı Maç",15:00 | Australia ALeague | Hearts vs Hibernian | SKY SPORTS FOOTBALL 1 [GB]
 http://127.0.0.1:6878/ace/getstream?id=8dbe2d515e9131fa311353537736f8c94be9b26d
-#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 2" group-title="Canlı Maç",15:30 | England Championship | Sheffield United vs Middlesbrough | SKY SPORTS FOOTBALL 2 [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 2" group-title="Canlı Maç",15:00 | Australia ALeague | Hearts vs Hibernian | SKY SPORTS FOOTBALL 2 [GB]
 http://127.0.0.1:6878/ace/getstream?id=54de746f7823812312b4000422618465f7d58f87
-#EXTINF:-1 tvg-name="SETANTA 2" group-title="Canlı Maç",15:30 | England Championship | Sheffield United vs Middlesbrough | SETANTA 2 [UA]
-http://127.0.0.1:6878/ace/getstream?id=f6d68cfa8694f814983f2a5757f4e0c4964b880c
-#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",15:30 | England Premier League | Aston Villa vs Leeds United | ELEVEN DAZN 1 [PT]
-http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-name="TNT SPORT 1" group-title="Canlı Maç",15:30 | England Premier League | Aston Villa vs Leeds United | TNT SPORT 1 [GB]
-http://127.0.0.1:6878/ace/getstream?id=19c5c13a8e7273d78d53fdaea3deaf1b80e938fa
-#EXTINF:-1 tvg-name="TNT SPORT 1 (2)" group-title="Canlı Maç",15:30 | England Premier League | Aston Villa vs Leeds United | TNT SPORT 1 (2) [GB]
-http://127.0.0.1:6878/ace/getstream?id=efc60cfe5e3a349baa02bcc49f6647c21a9c3c5b
-#EXTINF:-1 tvg-name="DAZN 1" group-title="Canlı Maç",15:30 | England Premier League | Aston Villa vs Leeds United | DAZN 1 [ES]
-http://127.0.0.1:6878/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Canlı Maç",15:30 | England Premier League | Aston Villa vs Leeds United | BEIN SPORTS 3 [TR]
-http://127.0.0.1:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
-#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",15:30 | England Premier League | Aston Villa vs Leeds United | SETANTA 1 [UA]
-http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
-#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",18:00 | England League One | Peterborough United vs Wycombe Wanderers | SKY SPORTS MAIN EVENT 1 [GB]
-http://127.0.0.1:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",18:00 | England League One | Peterborough United vs Wycombe Wanderers | SKY SPORTS MAIN EVENT 2 [GB]
-http://127.0.0.1:6878/ace/getstream?id=78266c15035d0ad8cbc58f821733931e1de434ab
-#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 1" group-title="Canlı Maç",18:00 | England League One | Peterborough United vs Wycombe Wanderers | SKY SPORTS FOOTBALL 1 [GB]
-http://127.0.0.1:6878/ace/getstream?id=8dbe2d515e9131fa311353537736f8c94be9b26d
-#EXTINF:-1 tvg-name="SKY SPORTS FOOTBALL 2" group-title="Canlı Maç",18:00 | England League One | Peterborough United vs Wycombe Wanderers | SKY SPORTS FOOTBALL 2 [GB]
-http://127.0.0.1:6878/ace/getstream?id=54de746f7823812312b4000422618465f7d58f87
-#EXTINF:-1 tvg-name="ELEVEN DAZN 3" group-title="Canlı Maç",18:00 | England Premier League | Everton vs Sunderland | ELEVEN DAZN 3 [PT]
-http://127.0.0.1:6878/ace/getstream?id=dae7d1251f069516cc0a9c8f15f6639d2a17df1e
-#EXTINF:-1 tvg-name="DAZN 4" group-title="Canlı Maç",18:00 | England Premier League | Everton vs Sunderland | DAZN 4 [ES]
-http://127.0.0.1:6878/ace/getstream?id=7e90956539f4e1318a63f3960e4f75c7c7c5a3b8
-#EXTINF:-1 tvg-name="ELEVEN DAZN 2" group-title="Canlı Maç",18:00 | England Premier League | Fulham vs Brighton & Hove Albion | ELEVEN DAZN 2 [PT]
-http://127.0.0.1:6878/ace/getstream?id=d08013df6e437a1fdf1e0c34f573fdf6a40c7fce
-#EXTINF:-1 tvg-name="DAZN 1" group-title="Canlı Maç",18:00 | England Premier League | Fulham vs Brighton & Hove Albion | DAZN 1 [ES]
-http://127.0.0.1:6878/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 tvg-name="BEIN SPORTS 4" group-title="Canlı Maç",18:00 | England Premier League | Fulham vs Brighton & Hove Albion | BEIN SPORTS 4 [TR]
-http://127.0.0.1:6878/ace/getstream?id=7683cd0cbacf55fa8b39c363219ffba1bc47cf9d
-#EXTINF:-1 tvg-name="SETANTA 2" group-title="Canlı Maç",18:00 | England Premier League | Fulham vs Brighton & Hove Albion | SETANTA 2 [UA]
-http://127.0.0.1:6878/ace/getstream?id=f6d68cfa8694f814983f2a5757f4e0c4964b880c
-#EXTINF:-1 tvg-name="ELEVEN DAZN 4" group-title="Canlı Maç",18:00 | England Premier League | Ipswich Town vs Brentford | ELEVEN DAZN 4 [PT]
-http://127.0.0.1:6878/ace/getstream?id=0f32c0131a2d9444996410801f4e18b04384db98
-#EXTINF:-1 tvg-name="DAZN 3" group-title="Canlı Maç",18:00 | England Premier League | Ipswich Town vs Brentford | DAZN 3 [ES]
-http://127.0.0.1:6878/ace/getstream?id=d1d9ec2361a6ac8edc0b2841866383768cc28df9
-#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",18:00 | England Premier League | Tottenham Hotspur vs AFC Bournemouth | ELEVEN DAZN 1 [PT]
-http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-name="DAZN 2" group-title="Canlı Maç",18:00 | England Premier League | Tottenham Hotspur vs AFC Bournemouth | DAZN 2 [ES]
-http://127.0.0.1:6878/ace/getstream?id=bb2d66e9e35c23e2b0d5e5eec1c9b3ede4296bdc
-#EXTINF:-1 tvg-name="DAZN 2 (2)" group-title="Canlı Maç",18:00 | England Premier League | Tottenham Hotspur vs AFC Bournemouth | DAZN 2 (2) [ES]
-http://127.0.0.1:6878/ace/getstream?id=b0eabe0fdd02fdd165896236765a9b753a2ff516
-#EXTINF:-1 tvg-name="BEIN SPORTS 2" group-title="Canlı Maç",18:00 | England Premier League | Tottenham Hotspur vs AFC Bournemouth | BEIN SPORTS 2 [TR]
-http://127.0.0.1:6878/ace/getstream?id=48bee10b883f17c7186d60f1e8022dca0ba41a05
-#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",18:00 | England Premier League | Tottenham Hotspur vs AFC Bournemouth | SETANTA 1 [UA]
-http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
-#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",20:30 | England Premier League | Hull City vs Liverpool | ELEVEN DAZN 1 [PT]
-http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-name="SKY SPORTS PREMIER" group-title="Canlı Maç",20:30 | England Premier League | Hull City vs Liverpool | SKY SPORTS PREMIER [GB]
-http://127.0.0.1:6878/ace/getstream?id=ec5eabe0144ccfffc337e1d6708e2afb81d0638e
-#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",20:30 | England Premier League | Hull City vs Liverpool | SKY SPORTS MAIN EVENT 1 [GB]
-http://127.0.0.1:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",20:30 | England Premier League | Hull City vs Liverpool | SKY SPORTS MAIN EVENT 2 [GB]
-http://127.0.0.1:6878/ace/getstream?id=78266c15035d0ad8cbc58f821733931e1de434ab
-#EXTINF:-1 tvg-name="DAZN 1" group-title="Canlı Maç",20:30 | England Premier League | Hull City vs Liverpool | DAZN 1 [ES]
-http://127.0.0.1:6878/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Canlı Maç",20:30 | England Premier League | Hull City vs Liverpool | BEIN SPORTS 3 [TR]
-http://127.0.0.1:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
-#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",20:30 | England Premier League | Hull City vs Liverpool | SETANTA 1 [UA]
-http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
-#EXTINF:-1 tvg-name="PREMIER SPORT 1" group-title="Canlı Maç",20:45 | Diğer | Kilmarnock vs Rangers | PREMIER SPORT 1 [GB]
-http://127.0.0.1:6878/ace/getstream?id=75a56863b6fe0407ad4305b4d7ee5643c3923565
-#EXTINF:-1 tvg-name="PREMIER SPORT 1 (2)" group-title="Canlı Maç",20:45 | Diğer | Kilmarnock vs Rangers | PREMIER SPORT 1 (2) [GB]
-http://127.0.0.1:6878/ace/getstream?id=13ddaf59c0f2d760fd3775acc254e13825206eac
-#EXTINF:-1 tvg-name="SPORTDIGITAL" group-title="Canlı Maç",20:45 | Diğer | Kilmarnock vs Rangers | SPORTDIGITAL [DE]
+#EXTINF:-1 tvg-name="SPORTDIGITAL" group-title="Canlı Maç",15:00 | Australia ALeague | Hearts vs Hibernian | SPORTDIGITAL [DE]
 http://127.0.0.1:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
-#EXTINF:-1 tvg-name="POLSAT SPORT PREMIUM 1" group-title="Canlı Maç",20:45 | Diğer | Kilmarnock vs Rangers | POLSAT SPORT PREMIUM 1 [PL]
-http://127.0.0.1:6878/ace/getstream?id=4ce55db7e578ff52a6e526cf610e477464b8a99f
-#EXTINF:-1 tvg-name="SETANTA 2" group-title="Canlı Maç",20:45 | Diğer | Kilmarnock vs Rangers | SETANTA 2 [UA]
-http://127.0.0.1:6878/ace/getstream?id=f6d68cfa8694f814983f2a5757f4e0c4964b880c
-#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",23:00 | England Premier League | Newcastle United vs Manchester City | ELEVEN DAZN 1 [PT]
+#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",17:00 | England Premier League | Coventry City vs Chelsea | ELEVEN DAZN 1 [PT]
 http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
-#EXTINF:-1 tvg-name="SKY SPORTS PREMIER" group-title="Canlı Maç",23:00 | England Premier League | Newcastle United vs Manchester City | SKY SPORTS PREMIER [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS PREMIER" group-title="Canlı Maç",17:00 | England Premier League | Coventry City vs Chelsea | SKY SPORTS PREMIER [GB]
 http://127.0.0.1:6878/ace/getstream?id=ec5eabe0144ccfffc337e1d6708e2afb81d0638e
-#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",23:00 | England Premier League | Newcastle United vs Manchester City | SKY SPORTS MAIN EVENT 1 [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",17:00 | England Premier League | Coventry City vs Chelsea | SKY SPORTS MAIN EVENT 1 [GB]
 http://127.0.0.1:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
-#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",23:00 | England Premier League | Newcastle United vs Manchester City | SKY SPORTS MAIN EVENT 2 [GB]
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",17:00 | England Premier League | Coventry City vs Chelsea | SKY SPORTS MAIN EVENT 2 [GB]
 http://127.0.0.1:6878/ace/getstream?id=78266c15035d0ad8cbc58f821733931e1de434ab
-#EXTINF:-1 tvg-name="MOVISTAR PLUS+" group-title="Canlı Maç",23:00 | England Premier League | Newcastle United vs Manchester City | MOVISTAR PLUS+ [ES]
-http://127.0.0.1:6878/ace/getstream?id=fa931cbc87dc9d66fdd30a9644e054b403960056
-#EXTINF:-1 tvg-name="DAZN 1" group-title="Canlı Maç",23:00 | England Premier League | Newcastle United vs Manchester City | DAZN 1 [ES]
+#EXTINF:-1 tvg-name="DAZN 1" group-title="Canlı Maç",17:00 | England Premier League | Coventry City vs Chelsea | DAZN 1 [ES]
 http://127.0.0.1:6878/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
-#EXTINF:-1 tvg-name="BEIN SPORTS 4" group-title="Canlı Maç",23:00 | England Premier League | Newcastle United vs Manchester City | BEIN SPORTS 4 [TR]
-http://127.0.0.1:6878/ace/getstream?id=7683cd0cbacf55fa8b39c363219ffba1bc47cf9d
-#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",23:00 | England Premier League | Newcastle United vs Manchester City | SETANTA 1 [UA]
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Canlı Maç",17:00 | England Premier League | Coventry City vs Chelsea | BEIN SPORTS 3 [TR]
+http://127.0.0.1:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
+#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",17:00 | England Premier League | Coventry City vs Chelsea | SETANTA 1 [UA]
+http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
+#EXTINF:-1 tvg-name="SPORTDIGITAL" group-title="Canlı Maç",18:30 | Portugal Primeira Liga | Santa Clara vs Estrela | SPORTDIGITAL [DE]
+http://127.0.0.1:6878/ace/getstream?id=5e94200ae8b1d95cb559fb150e5993d92e15d4e7
+#EXTINF:-1 tvg-name="ESPN 1" group-title="Canlı Maç",19:00 | Asia AFC Champions League Elite | Al Nassr vs Al Wasl | ESPN 1 [NL]
+http://127.0.0.1:6878/ace/getstream?id=79f10c6c6168e42bfc606f3f7b9e5f3ca79dedab
+#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",19:30 | England Premier League | Manchester United vs Nottingham Forest | ELEVEN DAZN 1 [PT]
+http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-name="SKY SPORTS PREMIER" group-title="Canlı Maç",19:30 | England Premier League | Manchester United vs Nottingham Forest | SKY SPORTS PREMIER [GB]
+http://127.0.0.1:6878/ace/getstream?id=ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",19:30 | England Premier League | Manchester United vs Nottingham Forest | SKY SPORTS MAIN EVENT 1 [GB]
+http://127.0.0.1:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",19:30 | England Premier League | Manchester United vs Nottingham Forest | SKY SPORTS MAIN EVENT 2 [GB]
+http://127.0.0.1:6878/ace/getstream?id=78266c15035d0ad8cbc58f821733931e1de434ab
+#EXTINF:-1 tvg-name="DAZN 1" group-title="Canlı Maç",19:30 | England Premier League | Manchester United vs Nottingham Forest | DAZN 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Canlı Maç",19:30 | England Premier League | Manchester United vs Nottingham Forest | BEIN SPORTS 3 [TR]
+http://127.0.0.1:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
+#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",19:30 | England Premier League | Manchester United vs Nottingham Forest | SETANTA 1 [UA]
+http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
+#EXTINF:-1 tvg-name="ELEVEN DAZN 1" group-title="Canlı Maç",22:00 | England Premier League | Crystal Palace vs Arsenal | ELEVEN DAZN 1 [PT]
+http://127.0.0.1:6878/ace/getstream?id=36cad67fed5a739757a9db844a551aa845a8d51b
+#EXTINF:-1 tvg-name="SKY SPORTS PREMIER" group-title="Canlı Maç",22:00 | England Premier League | Crystal Palace vs Arsenal | SKY SPORTS PREMIER [GB]
+http://127.0.0.1:6878/ace/getstream?id=ec5eabe0144ccfffc337e1d6708e2afb81d0638e
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 1" group-title="Canlı Maç",22:00 | England Premier League | Crystal Palace vs Arsenal | SKY SPORTS MAIN EVENT 1 [GB]
+http://127.0.0.1:6878/ace/getstream?id=eab7aeef0218ce8b0752e596e4792b69eda4df5e
+#EXTINF:-1 tvg-name="SKY SPORTS MAIN EVENT 2" group-title="Canlı Maç",22:00 | England Premier League | Crystal Palace vs Arsenal | SKY SPORTS MAIN EVENT 2 [GB]
+http://127.0.0.1:6878/ace/getstream?id=78266c15035d0ad8cbc58f821733931e1de434ab
+#EXTINF:-1 tvg-name="DAZN 1" group-title="Canlı Maç",22:00 | England Premier League | Crystal Palace vs Arsenal | DAZN 1 [ES]
+http://127.0.0.1:6878/ace/getstream?id=d5b2c6b940cf3df5e8f9dc6f000f0ea23a10b151
+#EXTINF:-1 tvg-name="BEIN SPORTS 3" group-title="Canlı Maç",22:00 | England Premier League | Crystal Palace vs Arsenal | BEIN SPORTS 3 [TR]
+http://127.0.0.1:6878/ace/getstream?id=ed81c333815247536edfcdb2755147e8c4144d62
+#EXTINF:-1 tvg-name="SETANTA 1" group-title="Canlı Maç",22:00 | England Premier League | Crystal Palace vs Arsenal | SETANTA 1 [UA]
 http://127.0.0.1:6878/ace/getstream?id=42fe2ce3ef6b92653a74d85b6e98c2ba0abee707
